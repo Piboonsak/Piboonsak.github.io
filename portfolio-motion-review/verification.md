@@ -4,7 +4,7 @@ Status: refreshed and ready for owner review; published as a GitHub Pages review
 
 ## Preview
 
-- Published URL: `https://piboonsak.github.io/`
+- Published URL: `https://piboonsak.github.io/portfolio-motion-review/`
 - Files: `index.html`, `styles.css`, `script.js`
 - Source preserved: `../piboonsak-theo-portfolio.html` was not edited.
 - Approval inputs: `../portfolio-motion-design.md` and `../career-portfolio-story-brief.md`
@@ -57,3 +57,4 @@ Status: refreshed and ready for owner review; published as a GitHub Pages review
 ## Remaining boundary
 
 This is a GitHub Pages review build, not a product deployment. It does not establish LedgerFlow, Openclaw, or Viriyah production status.
+
